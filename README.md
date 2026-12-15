@@ -1,28 +1,37 @@
-# Vince Gilbert Magramo
+<img src="./vince.svg" width="100%" alt="Vince Gilbert Magramo · Software developer and IT educator · Philippines, UTC+8">
 
-**Software developer · University educator**  
-Cagayan State University · Philippines
+I build **web applications and business software** for teams that sell products, manage inventory, and process records. I also teach IT at Cagayan State University.
 
-I build software for businesses and university offices, and I teach BSIT students how to design systems around the people who use them.
+**[Discuss a remote role or project ↗](https://github.com/vincemgrm/vincemgrm/issues/new?title=Work%20inquiry%20%E2%80%94%20&body=This%20inquiry%20is%20public.%20Please%20omit%20confidential%20details.%0A%0ARole%20or%20project%20overview%3A%0A%0ATimeline%20and%20time%20zone%3A%0A%0APublic%20job%20listing%20or%20company%20website%20(optional)%3A)** &nbsp; · &nbsp; [See my work live ↗](https://dsikletas.com/)
 
-One question connects my work in both places: **What happens when someone needs to undo a transaction?** In a parts shop, correcting an invoice can change stock, a customer's balance, and the day's sales report. That's the kind of problem I bring into the classroom.
+## 🚲 D’Sikletas Bicycle Store
 
-## What I build
+My first website release started with a question a cyclist might ask before leaving home. **Does the shop carry a 26-inch inner tube?**
 
-- **Parts and services software** — I connect repair estimates, sales, inventory, and installment payments so staff can trace a part from stock receipt to sale.
-- **Records management tools** — I build workflows that suggest filenames for scanned documents and let staff review each suggestion before filing.
+I built a searchable parts catalog where riders can filter by category, check a product photo, and find the item code to use at the counter. Try searching for **tube** under **Tires & Tubes**.
 
-## What I teach
+[**Browse the live catalog →**](https://dsikletas.com/#catalog) &nbsp; · &nbsp; [Store updates](https://dsikletas.com/#updates)
 
-I teach systems integration, mobile development, and information assurance. I also mentor capstone teams across web development, programming, and business intelligence. We start by mapping how a partner organization works, then decide where an API, a mobile app, or a dashboard would help.
+## Behind the counter
 
-## Explore my repositories
-
-| Project | Focus |
+| Business problem | How I approach it |
 | :--- | :--- |
-| [CSU Enrollment to Employment](https://github.com/vincemgrm/CSU-E2E) | University information systems at Cagayan State University |
-| [PHP Essentials](https://github.com/vincemgrm/PHP-Essentials-Lecture) | Lecture materials for students learning server-side development |
-| [DigitalPersona in C#](https://github.com/vincemgrm/DigitalPersona-CSharp) | Connecting fingerprint hardware to a C# application |
+| A repair estimate becomes a sale | I keep quoted parts in stock until the sale goes through, then check availability and prevent duplicate conversions. |
+| A shop owner needs to explain a margin | I trace each sold item to its purchase batch so the owner can compare acquisition cost with the actual selling price. |
+| Staff spend hours renaming scanned records | I build local tools that suggest filenames from document references and headings. Staff can correct each suggestion before filing. |
 
-**Application development** · PHP, JavaScript, Ionic, C#, VB.NET  
-**Data and reporting** · MySQL, Excel, Power BI, Crystal Reports
+**Web & mobile** &nbsp; `PHP` `JavaScript` `Ionic`  
+**Desktop & integration** &nbsp; `C#` `VB.NET` · [DigitalPersona fingerprint integration](https://github.com/vincemgrm/DigitalPersona-CSharp)  
+**Data & reporting** &nbsp; `MySQL` `Excel` `Power BI` `Crystal Reports`
+
+## In the classroom
+
+I mentor BSIT capstone teams in web development, programming, and business intelligence. We map a partner’s workflow, identify where people repeat work, and test whether the proposed software actually removes those steps.
+
+[PHP Essentials lectures](https://github.com/vincemgrm/PHP-Essentials-Lecture) &nbsp; · &nbsp; [CSU Enrollment to Employment](https://github.com/vincemgrm/CSU-E2E)
+
+---
+
+**Hiring remotely or planning a business application?** [Start a public GitHub inquiry →](https://github.com/vincemgrm/vincemgrm/issues/new?title=Work%20inquiry%20%E2%80%94%20&body=This%20inquiry%20is%20public.%20Please%20omit%20confidential%20details.%0A%0ARole%20or%20project%20overview%3A%0A%0ATimeline%20and%20time%20zone%3A%0A%0APublic%20job%20listing%20or%20company%20website%20(optional)%3A)
+
+Share a short overview and your time zone. Please keep personal and confidential information out of the public thread.
