@@ -1,6 +1,8 @@
 <img src="./vince.svg" width="100%" alt="Vince Gilbert Magramo · Software developer and IT educator · Philippines, UTC+8">
 
-I build **web applications and business software** for teams that sell products, manage inventory, and process records. I also teach IT at Cagayan State University.
+I’m a **CEO, software developer, and IT educator** with **10 years of experience in data handling**. I build business software that helps owners track stock, trace sales, and understand what they earn on each sale.
+
+**Credential** · DICT Data Processing Specialist &nbsp; · &nbsp; [LinkedIn ↗](https://ph.linkedin.com/in/vincemgrm)
 
 **[Discuss a remote role or project ↗](https://github.com/vincemgrm/vincemgrm/issues/new?title=Work%20inquiry%20%E2%80%94%20&body=This%20inquiry%20is%20public.%20Please%20omit%20confidential%20details.%0A%0ARole%20or%20project%20overview%3A%0A%0ATimeline%20and%20time%20zone%3A%0A%0APublic%20job%20listing%20or%20company%20website%20(optional)%3A)** &nbsp; · &nbsp; [See my work live ↗](https://dsikletas.com/)
 
@@ -26,7 +28,7 @@ I built a searchable parts catalog where riders can filter by category, check a 
 
 ## In the classroom
 
-I mentor BSIT capstone teams in web development, programming, and business intelligence. We map a partner’s workflow, identify where people repeat work, and test whether the proposed software actually removes those steps.
+At Cagayan State University, I mentor BSIT capstone teams in web development, programming, and business intelligence. We map a partner’s workflow, identify where people repeat work, and test whether the proposed software actually removes those steps.
 
 [PHP Essentials lectures](https://github.com/vincemgrm/PHP-Essentials-Lecture) &nbsp; · &nbsp; [CSU Enrollment to Employment](https://github.com/vincemgrm/CSU-E2E)
 
